@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{@apply bg-[#07090f] text-slate-200 antialiased overflow-x-hidden font-sans}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 20% 10%,rgba(99,102,241,.18),transparent 40%),radial-gradient(circle at 80% 30%,rgba(34,211,238,.12),transparent 40%),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:auto,auto,28px 28px}
+.glass{@apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md shadow-xl shadow-black/20}
+.grad{@apply bg-gradient-to-r from-cyan-300 via-blue-400 to-violet-400 bg-clip-text text-transparent}
+.btn{@apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300}
+:focus-visible{outline:2px solid #67e8f9;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
