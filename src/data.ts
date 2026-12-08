@@ -47,7 +47,7 @@ export const career: Experience[] = [
     description: { fr: 'ERP web React + TypeScript + NestJS, i18n FR/EN/AR avec RTL.', en: 'Web ERP with React + TypeScript + NestJS, FR/EN/AR i18n with RTL.', ar: 'نظام ERP بـ React وTypeScript وNestJS مع ترجمة FR/EN/AR ودعم RTL.' }, tech: ['React', 'TypeScript', 'Vite', 'NestJS', 'Recharts'] },
   { role: { fr: 'Développeur', en: 'Developer', ar: 'مطوّر' }, company: 'MediaNet', period: '2025', kind: 'job',
     description: { fr: 'Application mobile de livraison (Jetpack Compose) avec backend NestJS/Fastify.', en: 'Delivery mobile app (Jetpack Compose) with a NestJS/Fastify backend.', ar: 'تطبيق توصيل (Jetpack Compose) مع خلفية NestJS/Fastify.' }, tech: ['Jetpack Compose', 'NestJS', 'Fastify', 'OTP', 'SSL/TLS'] },
-  { role: { fr: 'Développeur (stage)', en: 'Developer (internship)', ar: 'مطوّر (تدريب)' }, company: 'TIDO', period: '2023–2024', kind: 'internship',
+  { role: { fr: 'Développeur mobile', en: 'Mobile developer', ar: 'مطوّر' }, company: 'TIDO', period: '2023–2025', kind: 'internship',
     description: { fr: "Applications Kotlin / Jetpack Compose : identité électronique, analyse d'émoji via Claude API, résumé de PDF.", en: 'Kotlin / Jetpack Compose apps: electronic identity, emoji analysis via Claude API, PDF summaries.', ar: 'تطبيقات Kotlin / Jetpack Compose: هوية إلكترونية وتحليل الإيموجي عبر Claude API وتلخيص PDF.' }, tech: ['Kotlin', 'Jetpack Compose', 'Claude API', 'WebSocket'] },
 ]
 export const education: Education[] = [
